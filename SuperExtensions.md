@@ -1,3 +1,5 @@
+Extensions on the SuperExtensions namespace.
+
 ## String extensions
 ### .IsNullOrEmpty
 ##### Original
