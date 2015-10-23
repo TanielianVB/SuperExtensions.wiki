@@ -1,6 +1,4 @@
-# SuperExtensions
-Extensions on the SuperExtensions namespace.
-## StringExtensions
+## String extensions
 ### .IsNullOrEmpty
 ##### Original
 ```c#
