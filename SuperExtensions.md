@@ -1,7 +1,16 @@
 Extensions on the SuperExtensions namespace.
-
-## String extensions
-### .IsNullOrEmpty
+# Int
+## .Pow
+##### Original
+```c#
+int i = Convert.ToInt32(Math.Pow(2, 2));
+```
+##### Extension
+```c#
+int i = 2.Pow(2);
+```
+# String
+## .IsNullOrEmpty
 ##### Original
 ```c#
 string str = "";
@@ -12,15 +21,16 @@ var b = string.IsNullOrEmpty(str);
 string str = "";
 var b = str.IsNullOrEmpty();
 ```
-
-### .IsNullOrWhiteSpace
+## .IsNullOrWhiteSpace
 ##### Original
 ```c#
 string str = "";
-var b = string.IsNullOrWhiteSpace(str);
+...
+if (string.IsNullOrWhiteSpace(str)) { ... }
 ```
 ##### Extension
 ```c#
 string str = "";
-var b = str.IsNullOrWhiteSpace();
+...
+if (str.IsNullOrWhiteSpace()) { ... };
 ```
