@@ -14,12 +14,14 @@ int i = 2.Pow(2);
 ##### Original
 ```c#
 string str = "";
-var b = string.IsNullOrEmpty(str);
+...
+if (string.IsNullOrEmpty(str)) { ... }
 ```
 ##### Extension
 ```c#
 string str = "";
-var b = str.IsNullOrEmpty();
+...
+if (str.IsNullOrEmpty()) { ... }
 ```
 ## .IsNullOrWhiteSpace
 ##### Original
