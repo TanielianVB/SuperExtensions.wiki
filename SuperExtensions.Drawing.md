@@ -2,8 +2,9 @@ Extensions on the SuperExtensions.Drawing namespace.
 # Bitmap
 ## .ToGrayScale
 ##### Original
-```c#
-Bitmap bitmap = ...;
+```C#
+Bitmap bitmap = ... ;
+
 Bitmap grayScaleBitmap = null;
 
 var newBitmap = new Bitmap(bitmap.Width, bitmap.Height);
@@ -29,7 +30,8 @@ using (var g = Graphics.FromImage(newBitmap))
 }
 ```
 ##### Extension
-```c#
-Bitmap bitmap = ...;
+```C#
+Bitmap bitmap = ... ;
+
 var grayScaleBitmap = bitmap.ToGrayScale();
 ```
