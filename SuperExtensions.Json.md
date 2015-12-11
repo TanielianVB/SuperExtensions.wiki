@@ -27,7 +27,7 @@ var json = test.ToJson();
 ```C#
 string json = ... ;
 
-var test = JsonConvert.DeserializeObject<T>(json);
+var test = JsonConvert.DeserializeObject<TestClass>(json);
 ```
 ##### Extension
 ```C#
