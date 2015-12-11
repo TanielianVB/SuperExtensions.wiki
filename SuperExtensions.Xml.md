@@ -2,7 +2,7 @@ Extensions on the SuperExtensions.Xml namespace.
 # \<T\>
 ## .ToXml
 ```C#
-where T : class, new()
+where T : new()
 ```
 ##### Original
 ```C#
@@ -26,7 +26,7 @@ var xml = test.ToXml();
 # string
 ## .FromXml\<T\>
 ```C#
-where T : class, new()
+where T : new()
 ```
 ##### Original
 ```C#
