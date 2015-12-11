@@ -1,6 +1,13 @@
 Extensions on the SuperExtensions.Drawing namespace.
-# Bitmap
-## .ToGrayScale
+
+# NuGet [![NuGet](https://img.shields.io/nuget/v/SuperExtensions.Drawing.svg)](https://www.nuget.org/packages/SuperExtensions.Drawing/) [![NuGet](https://img.shields.io/nuget/dt/SuperExtensions.Drawing.svg)](https://www.nuget.org/packages/SuperExtensions.Drawing/)
+To install [Super Extensions Drawing](https://www.nuget.org/packages/SuperExtensions.Drawing/), run the following command in the [Package Manager Console](http://docs.nuget.org/consume/package-manager-console)
+```PowerShell
+PM> Install-Package SuperExtensions.Drawing
+```
+# Methods
+## Bitmap
+### .ToGrayScale
 ##### Original
 ```C#
 Bitmap bitmap = ... ;
