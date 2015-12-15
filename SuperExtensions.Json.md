@@ -33,5 +33,5 @@ var test = JsonConvert.DeserializeObject<TestClass>(json);
 ```C#
 string json = ... ;
 
-var test = xml.FromJson<TestClass>();
+var test = json.FromJson<TestClass>();
 ```
